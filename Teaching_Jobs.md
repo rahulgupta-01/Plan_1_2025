@@ -1,16 +1,13 @@
 # WA Teaching Jobs
 
-List as at 30 Nov 2026, source Jobs WA (search.jobs.wa.gov.au), last checked 5:00am AWST
+List as at 1 Dec 2026, source Jobs WA (search.jobs.wa.gov.au), last checked 5:00am AWST
 
 Interactive Google Maps: https://www.google.com/maps/d/viewer?mid=1n10P8oE6OSIKV3GbUhl9LW3w-07Up_A&usp=sharing
 
 ## Open School Roles (Ordered by Closing Date)
 
 | Closes (4.30pm AWST) | Posted | School & Region | Subject / Title | Type & Term | Ref # | Contact | Key Notes |
-| :------------------- | :------------------- | :----------------------------------------------------------------------------------------------------------------------------------- | :-------------------------- | :------------------------- | :-------------- | :--------------------------------------------------------------------------------- | :-------------------------------------------- |
-| **Mon 30 Nov 2026** | Wed 11 Nov 2026 | [Kalgoorlie-Boulder CHS](https://search.jobs.wa.gov.au/jobs/teacher-digital-technologies-goldfields-esperance-region-western-australia-australia)<br>_(Goldfields-Esperance)_ | Digital Technologies | Permanent, FT | IPS/TCH1073044 | Amanda Morton<br>(08) 9092 0300<br>amanda.morton@education.wa.edu.au | Only exact Digital Tech title |
-| **Mon 30 Nov 2026** | Fri 20 Nov 2026 | [East Kimberley College](https://search.jobs.wa.gov.au/jobs/teacher-science-kimberley-region-western-australia-australia-225f800a-b15b-4317-9648-2de87215f022)<br>_(Kimberley)_ | Science | Permanent, FT | IPS/TCH1069669 | Brycen Godfrey<br>(08) 9168 4400<br>brycen.godfrey@education.wa.edu.au | Term 1 2027 start |
-| **Mon 30 Nov 2026** | Mon 23 Nov 2026 | [Harrisdale SHS](https://search.jobs.wa.gov.au/jobs/teacher-mathematics-perth-metropolitan-western-australia-australia-cd5a696b-92c2-45b4-a798-f438cb10b772)<br>_(Perth Metro)_ | Mathematics | Permanent, FT | IPS/TCH1075511 | Robert Forte<br>(08) 9397 8000<br>robert.forte@education.wa.edu.au | Term 1 2027 start |
+| :------------------- | :------------------- | :-------------------------------------------------- | :--------------------- | :--------------------- | :------------------- | :-------------------------------------------------- | :-------------------------------------------------- |
 | **Wed 2 Dec 2026** | Thu 19 Nov 2026 | [Narrogin SHS](https://search.jobs.wa.gov.au/jobs/teacher-mathematics-wheatbelt-region-western-australia-australia)<br>_(Wheatbelt)_ | Mathematics | Permanent, FT 0.1–1.0 _(Pool)_ | IPS/TCH1072478 | Tara Percival<br>(08) 9881 9300<br>tara.percival@education.wa.edu.au | Mentions LEAP support for new teachers |
 | **Fri 4 Dec 2026** | Tue 27 Oct 2026 | [Burringurrah RCS](https://search.jobs.wa.gov.au/jobs/teacher-secondary-generalist-gascoyne-region-western-australia-australia-mid-west-region)<br>_(Gascoyne)_ | Secondary Generalist | Fixed Term, FT (36m + perm) | SS/TCH1069350 | Paula Johnson<br>(08) 9943 0622<br>paula.johnson@education.wa.edu.au | Term 1 2027 start |
 | **Fri 11 Dec 2026** | Fri 27 Nov 2026 | [Kojonup DHS](https://search.jobs.wa.gov.au/jobs/teacher-science-south-west-region-western-australia-australia-great-southern-region)<br>_(Great Southern)_ | Science | Fixed Term, FT | SS/TCH1072484 | Ryan Blechynden<br>(08) 9831 3300<br>ryan.blechynden@education.wa.edu.au | Term 1 2027 start |
@@ -21,9 +18,9 @@ Interactive Google Maps: https://www.google.com/maps/d/viewer?mid=1n10P8oE6OSIKV
 ## Central Pools & Registers
 
 | Program | Closes | Target Audience | Key Details & Contact |
-| :-------------------------------------------------------------------------------------------------- | :--------------------------------------------------------------- | :--------------------------------------------------------------- | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| :------------------------------------------------------------------------------------------------- | :-------------------------------------------------- | :------------------------------------------------------------------------------------------------- | :------------------------------------------------------------------------------------------------- |
 | **[Graduate Teacher Pool](https://search.jobs.wa.gov.au/jobs/graduate-teacher-gascoyne-region-western-australia-australia-goldfields-esperance-region-perth-metropolitan-kimberley-region-great-southern-region-wheatbelt-region-mid-west-region-south-west-)** | **Wed 30 Jun 2027, 4.00pm AWST** | Graduate teachers (and final-year students near completion) seeking their first ongoing / permanent teaching role in a WA public school | A central pool – join once, stay visible to all WA public schools. No separate school application needed. Contact: Central Registers Team, (08) 9264 5083, recruitment.employmentregisters@education.wa.edu.au |
-| **[Teacher Employment Register](https://search.jobs.wa.gov.au/jobs/teacher-employment-register-gascoyne-region-western-australia-australia-goldfields-esperance-region-perth-metropolitan-kimberley-region-great-southern-region-wheatbelt-region-mid-west-region-)** | **Thu 31 Dec 2026, 4.30pm AWST** | Qualified teachers (and those with limited registration) seeking relief and short-term roles across WA public schools | A central register – join once, stay visible to all WA public schools. No separate school application needed. Contact: Central Registers Team, (08) 9264 5083, recruitment.employmentregisters@education.wa.edu.au |
+| **[Teacher Employment Register](https://search.jobs.wa.gov.au/jobs/teacher-employment-register-gascoyne-region-western-australia-australia-goldfields-esperance-region-perth-metropolitan-kimberley-region-great-southern-region-wheatbelt-region-mid-west-region-)** | **Thu 31 Dec 2026, 4.30pm AWST** | Experienced teachers seeking fixed-term or relief work across WA | A central register – join once, stay visible to all WA public schools. No separate school application needed. Contact: Central Registers Team, (08) 9264 5083, recruitment.employmentregisters@education.wa.edu.au |
 
 ---
 
