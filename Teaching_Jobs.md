@@ -1,6 +1,6 @@
 # WA Teaching Jobs
 
-List as at 2 Dec 2026, source Jobs WA (search.jobs.wa.gov.au), last checked 5:00am AWST
+List as at 2 Dec 2026, source Jobs WA (search.jobs.wa.gov.au), last checked 6:23pm AWST
 
 Interactive Google Maps: https://www.google.com/maps/d/viewer?mid=1n10P8oE6OSIKV3GbUhl9LW3w-07Up_A&usp=sharing
 
@@ -8,10 +8,10 @@ Interactive Google Maps: https://www.google.com/maps/d/viewer?mid=1n10P8oE6OSIKV
 
 | Closes (4.30pm AWST) | Posted | School & Region | Subject / Title | Type & Term | Ref # | Contact | Key Notes |
 | :------------------- | :------------------- | :-------------------------------------------------- | :--------------------- | :--------------------- | :------------------- | :-------------------------------------------------- | :-------------------------------------------------- |
-| **Wed 2 Dec 2026** | Thu 19 Nov 2026 | [Narrogin SHS](https://search.jobs.wa.gov.au/jobs/teacher-mathematics-wheatbelt-region-western-australia-australia)<br>_(Wheatbelt)_ | Mathematics | Permanent, FT 0.1–1.0 _(Pool)_ | IPS/TCH1072478 | Tara Percival<br>(08) 9881 9300<br>tara.percival@education.wa.edu.au | Mentions LEAP support for new teachers |
 | **Fri 4 Dec 2026** | Tue 27 Oct 2026 | [Burringurrah RCS](https://search.jobs.wa.gov.au/jobs/teacher-secondary-generalist-gascoyne-region-western-australia-australia-mid-west-region)<br>_(Gascoyne)_ | Secondary Generalist | Fixed Term, FT (36m + perm) | SS/TCH1069350 | Paula Johnson<br>(08) 9943 0622<br>paula.johnson@education.wa.edu.au | Term 1 2027 start |
 | **Fri 11 Dec 2026** | Fri 27 Nov 2026 | [Kojonup DHS](https://search.jobs.wa.gov.au/jobs/teacher-science-south-west-region-western-australia-australia-great-southern-region)<br>_(Great Southern)_ | Science | Fixed Term, FT | SS/TCH1072484 | Ryan Blechynden<br>(08) 9831 3300<br>ryan.blechynden@education.wa.edu.au | Term 1 2027 start |
 | **Fri 11 Dec 2026** | Tue 24 Nov 2026 | [Marble Bar Primary School](https://search.jobs.wa.gov.au/jobs/teacher-secondary-generalist-pilbara-region-western-australia-australia)<br>_(Pilbara)_ | Secondary Generalist | Fixed Term, FT (36m + perm) | IPS/TCH1074847 | Albert Koh<br>(08) 9178 8300<br>albert.koh2@education.wa.edu.au | Term 1 2027 start |
+| **Mon 14 Dec 2026** | Wed 2 Dec 2026 | [Carnarvon Community College](https://search.jobs.wa.gov.au/jobs/teacher-secondary-generalist-gascoyne-region-western-australia-australia-mid-west-region-f394d66b-24b1-4ff3-88dd-ecc8599858b5)<br>_(Gascoyne)_ | Secondary Generalist | Fixed Term, FT (12m + possible extension) | IPS/TCH1075542 | Bernadine Anning<br>(08) 9941 6000<br>bernadine.anning@education.wa.edu.au | Term 1 2027 start |
 
 ---
 
