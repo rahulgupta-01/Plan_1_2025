@@ -1,6 +1,6 @@
 # WA Teaching Jobs
 
-List as at Mon 7 Dec 2026, source Jobs WA (search.jobs.wa.gov.au), last checked 5:00am AWST
+List as at Mon 7 Dec 2026, source Jobs WA (search.jobs.wa.gov.au), last checked 6:30pm AWST
 
 Interactive Google Maps: https://www.google.com/maps/d/viewer?mid=1n10P8oE6OSIKV3GbUhl9LW3w-07Up_A&usp=sharing
 
@@ -8,6 +8,7 @@ Interactive Google Maps: https://www.google.com/maps/d/viewer?mid=1n10P8oE6OSIKV
 
 | Closes (4.30pm AWST) | Posted | School & Region | Subject / Title | Type & Term | Ref # | Contact | Key Notes |
 | :------------------- | :------------------- | :-------------------------------------------------- | :--------------------- | :--------------------- | :------------------- | :-------------------------------------------------- | :-------------------------------------------------- |
+| **Fri 11 Dec 2026, 4.30pm AWST** | Mon 7 Dec 2026 | [Coodanup College](https://search.jobs.wa.gov.au/jobs/teacher-mathematics-perth-metropolitan-western-australia-australia-peel-region)<br>_(Peel)_ | Mathematics | Permanent, FT | IPS/TCH1078543 | Benjamin Jones<br>(08) 9581 0900<br>benjamin.jones@education.wa.edu.au | Term 1 2027 start |
 | **Fri 11 Dec 2026, 4.30pm AWST** | Fri 27 Nov 2026 | [Kojonup DHS](https://search.jobs.wa.gov.au/jobs/teacher-science-south-west-region-western-australia-australia-great-southern-region)<br>_(Great Southern)_ | Science | Fixed Term, FT | SS/TCH1072484 | Ryan Blechynden<br>(08) 9831 3300<br>ryan.blechynden@education.wa.edu.au | Term 1 2027 start |
 | **Fri 11 Dec 2026, 4.30pm AWST** | Tue 24 Nov 2026 | [Marble Bar Primary School](https://search.jobs.wa.gov.au/jobs/teacher-secondary-generalist-pilbara-region-western-australia-australia)<br>_(Pilbara)_ | Secondary Generalist | Fixed Term, FT (36m + perm) | IPS/TCH1074847 | Albert Koh<br>(08) 9178 8300<br>albert.koh2@education.wa.edu.au | Term 1 2027 start |
 | **Mon 14 Dec 2026, 4.30pm AWST** | Wed 2 Dec 2026 | [Carnarvon Community College](https://search.jobs.wa.gov.au/jobs/teacher-secondary-generalist-gascoyne-region-western-australia-australia-mid-west-region-f394d66b-24b1-4ff3-88dd-ecc8599858b5)<br>_(Gascoyne)_ | Secondary Generalist | Fixed Term, FT (12m + possible extension) | IPS/TCH1075542 | Bernadine Anning<br>(08) 9941 6000<br>bernadine.anning@education.wa.edu.au | Term 1 2027 start |
