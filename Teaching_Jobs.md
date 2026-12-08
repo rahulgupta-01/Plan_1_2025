@@ -1,6 +1,6 @@
 # WA Teaching Jobs
 
-List as at Tue 8 Dec 2026, source Jobs WA (search.jobs.wa.gov.au), last checked 5:00am AWST
+List as at Wed 9 Dec 2026, source Jobs WA (search.jobs.wa.gov.au), last checked 5:00am AWST
 
 Interactive Google Maps: https://www.google.com/maps/d/viewer?mid=1n10P8oE6OSIKV3GbUhl9LW3w-07Up_A&usp=sharing
 
