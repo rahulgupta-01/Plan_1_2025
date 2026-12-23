@@ -1,6 +1,6 @@
 # WA Teaching Jobs
 
-List as at Wed 23 Dec 2026, source Jobs WA (search.jobs.wa.gov.au), last checked 5:00am AWST
+List as at Thu 24 Dec 2026, source Jobs WA (search.jobs.wa.gov.au), last checked 5:00am AWST
 
 Interactive Google Maps: https://www.google.com/maps/d/viewer?mid=1n10P8oE6OSIKV3GbUhl9LW3w-07Up_A&usp=sharing
 
@@ -13,6 +13,7 @@ Interactive Google Maps: https://www.google.com/maps/d/viewer?mid=1n10P8oE6OSIKV
 | **Fri 8 Jan 2027, 4.30pm AWST** | Thu 3 Dec 2026 | [Jigalong Remote Community School](https://search.jobs.wa.gov.au/jobs/teacher-generalist-pilbara-region-western-australia-australia)<br>_(Pilbara)_ | Secondary Generalist | Permanent & Fixed Term, FT _(Pool)_ | SS/TCH1078340 | james giddings<br>james.giddings@education.wa.edu.au | Pool for 2027; Term 1 2027 start |
 | **Wed 13 Jan 2027, 4.30pm AWST** | Fri 18 Dec 2026 | [Coastal Lakes College](https://search.jobs.wa.gov.au/jobs/teacher-mathematics-peel-region-western-australia-australia-perth-metropolitan)<br>_(Peel)_ | Mathematics | Permanent, FT | IPS/TCH1080886 | michelle reeves<br>(08) 9583 2800<br>michelle.reeves@education.wa.edu.au | Secondary; commencing Term 1, 2027 |
 | **Mon 8 Feb 2027, 4.30pm AWST** | Mon 14 Dec 2026 | [Halls Head College](https://search.jobs.wa.gov.au/jobs/teacher-science-perth-metropolitan-western-australia-australia-peel-region)<br>_(Peel)_ | Science | Fixed Term, FT (6m + possible extension) | IPS/TCH1080572 | luke green<br>0401 279 741<br>luke.green@education.wa.edu.au | Term 2 2027 start |
+| **Fri 19 Mar 2027, 4.30pm AWST** | Thu 24 Dec 2026 | [Hedland Senior High School](https://search.jobs.wa.gov.au/jobs/teacher-science-pilbara-region-western-australia-australia)<br>_(Pilbara)_ | Science | Fixed Term, FT (12 months) | IPS/TCH1081466 | carmel ford<br>(08) 9158 1900<br>carmel.ford@education.wa.edu.au | Term 2 2027 start |
 
 ---
 
